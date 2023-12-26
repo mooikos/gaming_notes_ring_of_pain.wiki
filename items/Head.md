@@ -1,6 +1,5 @@
-# head
+# common
 
-common
 - S
 - A
   - helmet
@@ -21,15 +20,18 @@ common
   - strikers veil
     - Negative defense means death. In very specific builds, can be quite powerful.
 
-rare
+# rare
+
 - S
 - A
 
-epic
+# epic
+
 - S
 - A
 
-legendary
+# legendary
+
 - S
 - A
   - maniacal
