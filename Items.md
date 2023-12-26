@@ -3,24 +3,6 @@
 https://steamcommunity.com/sharedfiles/filedetails/?id=2263002231
 
 
-## head
-
-common
-- S
-- A
-  - hermits tiara
-    - A trap that is still a decent item, don't try to keep the effect active for more than the few first rooms, you'll lose too much on it. Worth keeping for the high clarity until decently late. Has potential to be game winning, but requires very specific builds.
-- B
-  - bandana
-    - A decent item if you have nothing else, but it won't push you over the edge. Don't rely on its effect.
-- C
-- trash
-  - chaotic underwear
-    - Don't take it in a normal run, it'll more often than not ruin you. But... if you were to find it early on, it's worth a shot for a special build run where you'll try to sabotage your speed all you can.
-  - strikers veil
-    - Negative defense means death. In very specific builds, can be quite powerful.
-
-
 ## body
 
 common
@@ -58,6 +40,20 @@ common
   - soul stealer
     - The bonus on souls is alluring. The lowered defense means that early on, it will kill you, but the immense advantage provided can be worth the risk.
 
+rare
+- S
+- A
+
+epic
+- S
+- A
+
+legendary
+- S
+- A
+  - brewers gloves
+    - Great survivability, losing the defense is easily compensated with the rest and potion making.
+
 
 ## legs
 
@@ -66,10 +62,14 @@ common
 - A
   - bindings
     - Really strong, requires to focus on resilience.
+  - guards
+    - The guaranteed parry bonus is huge, and can be worth keeping even late game.
 - B
 - C
   - fancy tights
     - Usable.
+  - shorts
+    - You don't want to lose defense for only this. Very fringe use, although it sometimes can be picked, but be wary of the drawback.
 
 rare
 - S
@@ -79,6 +79,10 @@ rare
   - dark pants
     - Mediocre, the lack of drawback is noticeable for pants.
 
+epic
+- S
+  - Does it also make my bed and prepare coffee? Seems like it.
+- A
 
 
 ## feet
@@ -96,6 +100,23 @@ common
     - Thankfully it doesn't give any negative stats.
   - slippers
     - Fringe use if you try to do a build with clarity or chaotic underwear, otherwise not worth the bother unless you have too much speed.
+
+rare
+- S
+- A
+- B
+- C
+- trash
+  - spiked
+    - It's worse than the Spike Suit, which is already a poor pick. Don't bother, Guards is way better and is a lower tier.
+
+epic
+- S
+- A
+  - mist walker
+    - Aggressive stats for boots, enables all the item limit items a lot more easily. The tiara dream isn't a dream anymore.
+  - sneaky
+    - Fairly even stats, and a strong ability that is always reliable when it proves unreliable.
 
 
 ## off hand
@@ -127,6 +148,8 @@ common
 
 rare
 - S
+  - soul torch
+    - One of the best choices for weapons of this tier. The soul damage can ramp up really fast, and the stats are good in themselves.
 - A
 - B
 - C
@@ -138,6 +161,8 @@ rare
 
 epic
 - S
+  - poison sword
+    - Even though poison weapons are always iffy, the amount applied here is too high to disregard.
 - A
   - soul claw
     - A great payoff for spells, the damage can make the difference although be careful with exploders. Good stats as well.
@@ -151,6 +176,8 @@ common
     - One of my favorite common items (totally not because I suggested it), it has a very complex potential. Try to maximize the health gain, then change it later on (or never do and keep gaining max health). You can't get wrong if you take it, and if it doesn't work, the drawback is minimal. Very strong synergy with healing items that can keep your health maxed. The only item that stays S tier regardless of your starting candle!
 - A
 - B
+  - spiritual
+    - Fun at the start, useless later on. God tier with Tiara.
 - C
   - weightless
     - Provides a significant boost, but becomes a liability as you progress, swap asap.
@@ -159,10 +186,24 @@ rare
 - S
 - A
 - B
+  - masochist
+    - In itself, the stats are horrible. The ability might make it worth it and could compensate the lost health.
+  - slow burn
+    - An ability that makes you dream, but the stats are bad. Don't overestimate it...
 - C
 - trash
   - dark defiance
     - It's been a while since we had a trap! And this one has great stats, so strong. The ability is a killer, it will always make the situation troublesome, and we don't need that. Don't pick it. Can be interesting with transform payoffs.
+
+epic
+- S
+- A
+
+legendary
+- S
+  - eruption  
+    - A very good item that enables first strike, boosts critical chance, and then triples the damage from crits? This is hard to say no.
+- A
 
 
 ## jar
@@ -247,6 +288,16 @@ common
   - blood ritual
     - The meme item in person! It's unusable. You're losing the max health that could be regained before you die from attacking, and the best part? It's barely 20% to regain 1 health! While usually max health drawbacks can be scoffed at, this one is almost half of your starting life, there's no use regaining a bit of health if you're dead by losing some. Every charm is better than that, having no charm is better than that!
 
+rare
+- S
+- A
+
+epic
+- S
+- A
+  - berzerker relic
+    - Very strong offensive charm. Intimidate is still as good.
+
 
 ## gem
 
@@ -267,11 +318,28 @@ common
   - opalescence
     - Do you wish to lose the run? Then just take it.
 
+rare
+- S
+- A
+
+epic
+- S
+  - reapers heart
+    - Very aggressive. Is guaranteed crit chance with Pain.
+- A
+  - chrysallis heart
+    - Similar to Bright Jewel.
+- B
+  - precious
+    - Slow to become good, can build up nicely if found early.
+
 
 ## book
 
 common
 - S
+  - poison
+    - A ridiculously useful spell for the start, dealing 10 damage free of retaliation, allows to set off exploders safely. Nothing you wouldn't want from it.
 - A
   - cure
     - Strong help, can sometimes stopgap huge poison damage. Good all around.
@@ -341,3 +409,9 @@ epic
 - B
   - weaken
     - Not amazing, but it works on bosses.
+
+legendary
+- S
+- A
+  - crushing dash
+    - Can be really strong, or not, but rarely isn't useful. Being risk-free is a huge advantage.
